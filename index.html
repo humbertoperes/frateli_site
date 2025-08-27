@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <style>
+    body {
+      opacity: 1;
+      transition: opacity 1.2s cubic-bezier(.77,0,.18,1);
+    }
+    body.fadeout {
+      opacity: 0;
+    }
+  </style>
+  <!-- Removida animação de fade-in para carregamento instantâneo -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frateli Offshore</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', Arial, sans-serif;
+      background: transparent;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      flex-direction: column;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+  /* Removida a sobreposição para deixar o vídeo mais claro */
+
+    .logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: rgba(255,255,255,0.85);
+  border-radius: 18px;
+  box-shadow: 0 4px 32px #00339999;
+  padding: 18px 32px;
+  margin-bottom: 36px;
+  max-width: 340px;
+  margin-left: auto;
+  margin-right: auto;
+  /* Removido border para evitar duplicidade visual */
+  transition: background 0.3s;
+    }
+    .logo img {
+      max-width: 170px;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 2px 18px #003399cc;
+      transition: transform 0.3s;
+      background: transparent;
+  /* Removido border da imagem para evitar duplicidade visual */
+    }
+    .logo img:hover {
+      transform: scale(1.10);
+      box-shadow: 0 8px 32px #003399cc;
+      background: #fff;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      margin-bottom: 20px;
+      color: #fff;
+      font-family: 'Montserrat', Arial, sans-serif;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-shadow: 0 4px 18px #003399cc, 0 1px 0 #fff8;
+      background: none;
+      border-radius: 0;
+      padding: 0;
+      box-shadow: none;
+      margin-left: auto;
+      margin-right: auto;
+      max-width: 420px;
+    }
+
+    .contacts {
+      font-size: 1.13rem;
+      color: #fff;
+      background: rgba(0,0,0,0.25);
+      border-radius: 14px;
+      padding: 22px 38px 16px 38px;
+      box-shadow: 0 2px 24px #00339955;
+      display: inline-block;
+      margin-bottom: 22px;
+      font-family: 'Montserrat', Arial, sans-serif;
+      font-weight: 500;
+      letter-spacing: 1px;
+      text-shadow: 0 2px 16px #003399cc, 0 1px 0 #fff8;
+    }
+
+    .contacts p {
+      margin: 14px 0 8px 0;
+      text-shadow: 0 1px 8px #00339999;
+    }
+
+    .contacts a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 400;
+      transition: color 0.2s, text-shadow 0.2s;
+      text-shadow: 0 1px 8px #003399cc;
+    }
+
+    .contacts a:hover {
+      text-decoration: underline;
+      color: #aeeaff;
+      text-shadow: 0 2px 16px #0055cc;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    document.body.classList.add('fadeout');
+    window.addEventListener('DOMContentLoaded', function() {
+      setTimeout(function() {
+        document.body.classList.remove('fadeout');
+      }, 50);
+    });
+  </script>
+  <!-- Script de animação removido -->
+  <!-- Vídeo de fundo -->
+  <video autoplay muted loop id="bg-video" style="position:fixed; right:0; bottom:0; min-width:100vw; min-height:100vh; z-index:-2; object-fit:cover;">
+    <source src="mar calmo.mp4" type="video/mp4">
+    Seu navegador não suporta vídeo em HTML5.
+  </video>
+  <!-- Sobreposição removida para clareza do vídeo -->
+
+  <div class="logo" style="background: #fff; box-shadow: 0 0 0 8px #00339922, 0 2px 18px #00339944; padding: 10px; margin: 36px auto; max-width: 170px; border-radius: 16px; display: flex; justify-content: center; align-items: center;">
+    <img src="logo.png" alt="Frateli Offshore Logo" style="max-width: 140px; width: 100%; border-radius: 10px; background: transparent; box-shadow: 0 0 16px 2px #00339955; border: none;">
+  </div>
+  <style>
+    @media (max-width: 600px) {
+      body {
+        padding: 10px;
+      }
+      .logo {
+        max-width: 90vw !important;
+        padding: 12px !important;
+        margin: 18px auto !important;
+      }
+      .logo img {
+        max-width: 70vw !important;
+      }
+      h1 {
+        font-size: 1.3rem !important;
+        max-width: 90vw !important;
+      }
+      .contacts {
+        font-size: 0.98rem !important;
+        padding: 10px 8vw !important;
+        margin-bottom: 12px !important;
+      }
+    }
+  </style>
+
+  <h1>Entre em contato</h1>
+  <div style="color:#fff; font-size:1.08rem; margin-bottom:10px; text-shadow:0 1px 8px #00339999;">Serviços Offshore</div>
+  <div class="contacts">
+    <p><strong style="font-size:1.15rem; font-weight:700;">Donizeti Carneiro</strong><br>
+      <a href="mailto:donizeti@fratelioffshore.com.br">donizeti@fratelioffshore.com.br</a>
+    </p>
+    <p><strong style="font-size:1.15rem; font-weight:700;">Ivan Barros</strong><br>
+      <a href="mailto:ivan@fratelioffshore.com.br">ivan@fratelioffshore.com.br</a>
+    </p>
+    <div style="margin-top:18px; font-size:0.98rem; color:#e0e0e0; text-shadow:0 1px 8px #00339999;">© 2025 Frateli Offshore</div>
+  </div>
+</body>
+</html>
